@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="تواصل مع شركة الرافد للخدمات النفطية - نحن هنا لخدمتك">
+    <title>اتصل بنا | شركة الرافد للخدمات النفطية</title>
+    <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <img src="assets/logo.jpg" alt="Al-Rafid Logo">
+                <span class="navbar-brand">شركة الرافد</span>
+            </div>
+
+            <button class="navbar-toggle" id="navbarToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="navbar-menu" id="navbarMenu">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">من نحن</a></li>
+                <li><a href="services.html">خدماتنا</a></li>
+                <li><a href="contact.html" class="active">اتصل بنا</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="hero" style="min-height: 50vh;">
+        <div class="hero-content">
+            <h1 class="hero-title">اتصل بنا</h1>
+            <p class="hero-subtitle">نحن هنا لخدمتك والإجابة على جميع استفساراتك</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section">
+        <div class="container">
+            <div class="grid grid-2" style="gap: var(--spacing-3xl); align-items: start;">
+                <!-- Contact Form -->
+                <div class="card">
+                    <div class="card-header">
+                        <h3 style="color: white; margin: 0; text-align: center;">أرسل لنا رسالة</h3>
+                    </div>
+                    <div class="card-body">
+                        <form id="contactForm">
+                            <div style="margin-bottom: var(--spacing-lg);">
+                                <label for="name"
+                                    style="display: block; margin-bottom: var(--spacing-sm); font-weight: 600; color: var(--color-primary);">
+                                    الاسم الكامل <span style="color: var(--color-secondary);">*</span>
+                                </label>
+                                <input type="text" id="name" name="name" required
+                                    style="width: 100%; padding: var(--spacing-md); border: 2px solid var(--color-neutral-300); border-radius: var(--radius-md); font-family: var(--font-primary); font-size: var(--font-size-base); transition: border-color var(--transition-fast);"
+                                    onfocus="this.style.borderColor='var(--color-secondary)'"
+                                    onblur="this.style.borderColor='var(--color-neutral-300)'">
+                            </div>
+
+                            <div style="margin-bottom: var(--spacing-lg);">
+                                <label for="email"
+                                    style="display: block; margin-bottom: var(--spacing-sm); font-weight: 600; color: var(--color-primary);">
+                                    البريد الإلكتروني <span style="color: var(--color-secondary);">*</span>
+                                </label>
+                                <input type="email" id="email" name="email" required
+                                    style="width: 100%; padding: var(--spacing-md); border: 2px solid var(--color-neutral-300); border-radius: var(--radius-md); font-family: var(--font-primary); font-size: var(--font-size-base); transition: border-color var(--transition-fast);"
+                                    onfocus="this.style.borderColor='var(--color-secondary)'"
+                                    onblur="this.style.borderColor='var(--color-neutral-300)'">
+                            </div>
+
+                            <div style="margin-bottom: var(--spacing-lg);">
+                                <label for="phone"
+                                    style="display: block; margin-bottom: var(--spacing-sm); font-weight: 600; color: var(--color-primary);">
+                                    رقم الهاتف <span style="color: var(--color-secondary);">*</span>
+                                </label>
+                                <input type="tel" id="phone" name="phone" required
+                                    style="width: 100%; padding: var(--spacing-md); border: 2px solid var(--color-neutral-300); border-radius: var(--radius-md); font-family: var(--font-primary); font-size: var(--font-size-base); transition: border-color var(--transition-fast);"
+                                    onfocus="this.style.borderColor='var(--color-secondary)'"
+                                    onblur="this.style.borderColor='var(--color-neutral-300)'">
+                            </div>
+
+                            <div style="margin-bottom: var(--spacing-lg);">
+                                <label for="subject"
+                                    style="display: block; margin-bottom: var(--spacing-sm); font-weight: 600; color: var(--color-primary);">
+                                    الموضوع <span style="color: var(--color-secondary);">*</span>
+                                </label>
+                                <input type="text" id="subject" name="subject" required
+                                    style="width: 100%; padding: var(--spacing-md); border: 2px solid var(--color-neutral-300); border-radius: var(--radius-md); font-family: var(--font-primary); font-size: var(--font-size-base); transition: border-color var(--transition-fast);"
+                                    onfocus="this.style.borderColor='var(--color-secondary)'"
+                                    onblur="this.style.borderColor='var(--color-neutral-300)'">
+                            </div>
+
+                            <div style="margin-bottom: var(--spacing-xl);">
+                                <label for="message"
+                                    style="display: block; margin-bottom: var(--spacing-sm); font-weight: 600; color: var(--color-primary);">
+                                    الرسالة <span style="color: var(--color-secondary);">*</span>
+                                </label>
+                                <textarea id="message" name="message" rows="5" required
+                                    style="width: 100%; padding: var(--spacing-md); border: 2px solid var(--color-neutral-300); border-radius: var(--radius-md); font-family: var(--font-primary); font-size: var(--font-size-base); resize: vertical; transition: border-color var(--transition-fast);"
+                                    onfocus="this.style.borderColor='var(--color-secondary)'"
+                                    onblur="this.style.borderColor='var(--color-neutral-300)'"></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">
+                                <i class="fas fa-paper-plane" style="margin-left: var(--spacing-sm);"></i>
+                                إرسال الرسالة
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Contact Information -->
+                <div>
+                    <div class="card" style="margin-bottom: var(--spacing-xl);">
+                        <div class="card-header" style="background: var(--gradient-secondary);">
+                            <h3 style="color: white; margin: 0; text-align: center;">معلومات الاتصال</h3>
+                        </div>
+                        <div class="card-body">
+                            <div style="margin-bottom: var(--spacing-xl);">
+                                <div
+                                    style="display: flex; align-items: center; gap: var(--spacing-md); margin-bottom: var(--spacing-md);">
+                                    <div class="card-icon"
+                                        style="width: 50px; height: 50px; font-size: var(--font-size-xl);">
+                                        <i class="fas fa-phone"></i>
+                                    </div>
+                                    <div>
+                                        <h4 style="margin: 0; margin-bottom: var(--spacing-xs);">أرقام الهاتف</h4>
+                                        <p
+                                            style="margin: 0; font-size: var(--font-size-lg); color: var(--color-neutral-700);">
+                                            <a href="tel:0913279355"
+                                                style="color: var(--color-secondary); display: block; margin-bottom: var(--spacing-xs);">0913279355</a>
+                                            <a href="tel:0915747007"
+                                                style="color: var(--color-secondary); display: block; margin-bottom: var(--spacing-xs);">0915747007</a>
+                                            <a href="tel:0925168682"
+                                                style="color: var(--color-secondary); display: block;">0925168682</a>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div style="margin-bottom: var(--spacing-xl);">
+                                <div style="display: flex; align-items: center; gap: var(--spacing-md);">
+                                    <div class="card-icon"
+                                        style="width: 50px; height: 50px; font-size: var(--font-size-xl);">
+                                        <i class="fas fa-clock"></i>
+                                    </div>
+                                    <div>
+                                        <h4 style="margin: 0; margin-bottom: var(--spacing-xs);">ساعات العمل</h4>
+                                        <p style="margin: 0; color: var(--color-neutral-700);">
+                                            السبت - الخميس: 8:00 ص - 5:00 م<br>
+                                            الجمعة: مغلق
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <div style="display: flex; align-items: center; gap: var(--spacing-md);">
+                                    <div class="card-icon"
+                                        style="width: 50px; height: 50px; font-size: var(--font-size-xl);">
+                                        <i class="fas fa-headset"></i>
+                                    </div>
+                                    <div>
+                                        <h4 style="margin: 0; margin-bottom: var(--spacing-xs);">الدعم الفني</h4>
+                                        <p style="margin: 0; color: var(--color-neutral-700);">
+                                            متوفر 24/7 لحالات الطوارئ
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Contact Card -->
+                    <div class="card" style="background: var(--gradient-primary); color: white;">
+                        <div class="card-body text-center">
+                            <i class="fas fa-phone-volume"
+                                style="font-size: var(--font-size-5xl); margin-bottom: var(--spacing-md); color: var(--color-secondary);"></i>
+                            <h3 style="color: white; margin-bottom: var(--spacing-md);">اتصل بنا الآن</h3>
+                            <p style="color: var(--color-neutral-100); margin-bottom: var(--spacing-lg);">
+                                فريقنا جاهز للإجابة على جميع استفساراتك
+                            </p>
+                            <div style="display: flex; flex-direction: column; gap: var(--spacing-sm);">
+                                <a href="tel:0913279355" class="btn btn-secondary"
+                                    style="background: white; color: var(--color-primary); border: none;">
+                                    <i class="fas fa-phone" style="margin-left: var(--spacing-sm);"></i>
+                                    0913279355
+                                </a>
+                                <a href="tel:0915747007" class="btn btn-secondary"
+                                    style="background: white; color: var(--color-primary); border: none;">
+                                    <i class="fas fa-phone" style="margin-left: var(--spacing-sm);"></i>
+                                    0915747007
+                                </a>
+                                <a href="tel:0925168682" class="btn btn-secondary"
+                                    style="background: white; color: var(--color-primary); border: none;">
+                                    <i class="fas fa-phone" style="margin-left: var(--spacing-sm);"></i>
+                                    0925168682
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section (Placeholder) -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="text-center mb-xl">
+                <h2 class="text-primary">موقعنا</h2>
+            </div>
+            <div class="card">
+                <div class="card-body"
+                    style="padding: 0; height: 400px; background: var(--color-neutral-200); display: flex; align-items: center; justify-content: center;">
+                    <div class="text-center">
+                        <i class="fas fa-map-marked-alt"
+                            style="font-size: var(--font-size-6xl); color: var(--color-primary); margin-bottom: var(--spacing-md);"></i>
+                        <p style="font-size: var(--font-size-lg); color: var(--color-neutral-700);">
+                            خريطة الموقع<br>
+                            <small style="color: var(--color-neutral-700);">يمكن إضافة خريطة Google Maps هنا</small>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section">
+        <div class="container">
+            <div class="text-center mb-xl">
+                <h2 class="text-primary">الأسئلة الشائعة</h2>
+            </div>
+
+            <div class="grid grid-2">
+                <div class="card">
+                    <div class="card-body">
+                        <h4 style="color: var(--color-secondary); margin-bottom: var(--spacing-md);">
+                            <i class="fas fa-question-circle" style="margin-left: var(--spacing-sm);"></i>
+                            ما هي الخدمات التي تقدمونها؟
+                        </h4>
+                        <p>نقدم مجموعة شاملة من الخدمات النفطية تشمل الحفر، الصيانة، اللوجستيات، السلامة، والاستشارات
+                            الهندسية.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-body">
+                        <h4 style="color: var(--color-secondary); margin-bottom: var(--spacing-md);">
+                            <i class="fas fa-question-circle" style="margin-left: var(--spacing-sm);"></i>
+                            كيف يمكنني الحصول على عرض سعر؟
+                        </h4>
+                        <p>يمكنك التواصل معنا عبر الهاتف أو إرسال رسالة من خلال نموذج الاتصال، وسنقوم بالرد عليك في أقرب
+                            وقت ممكن.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-body">
+                        <h4 style="color: var(--color-secondary); margin-bottom: var(--spacing-md);">
+                            <i class="fas fa-question-circle" style="margin-left: var(--spacing-sm);"></i>
+                            هل تقدمون خدمات الطوارئ؟
+                        </h4>
+                        <p>نعم، نوفر دعماً فنياً على مدار الساعة طوال أيام الأسبوع لحالات الطوارئ.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-body">
+                        <h4 style="color: var(--color-secondary); margin-bottom: var(--spacing-md);">
+                            <i class="fas fa-question-circle" style="margin-left: var(--spacing-sm);"></i>
+                            ما هي المناطق التي تخدمونها؟
+                        </h4>
+                        <p>نقدم خدماتنا في جميع أنحاء المنطقة. للمزيد من التفاصيل، يرجى التواصل معنا مباشرة.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer
+        style="background: var(--color-neutral-900); color: white; padding: var(--spacing-3xl) 0 var(--spacing-lg) 0;">
+        <div class="container">
+            <div class="grid grid-3" style="margin-bottom: var(--spacing-2xl);">
+                <div>
+                    <img src="assets/logo.jpg" alt="Al-Rafid Logo"
+                        style="height: 60px; margin-bottom: var(--spacing-md);">
+                    <h3 style="color: white;">شركة الرافد للخدمات النفطية</h3>
+                    <p style="color: var(--color-neutral-300);">شريكك الموثوق في قطاع النفط والطاقة</p>
+                </div>
+
+                <div>
+                    <h4 style="color: white; margin-bottom: var(--spacing-md);">روابط سريعة</h4>
+                    <ul style="list-style: none;">
+                        <li style="margin-bottom: var(--spacing-sm);"><a href="index.html"
+                                style="color: var(--color-neutral-300);">الرئيسية</a></li>
+                        <li style="margin-bottom: var(--spacing-sm);"><a href="about.html"
+                                style="color: var(--color-neutral-300);">من نحن</a></li>
+                        <li style="margin-bottom: var(--spacing-sm);"><a href="services.html"
+                                style="color: var(--color-neutral-300);">خدماتنا</a></li>
+                        <li style="margin-bottom: var(--spacing-sm);"><a href="contact.html"
+                                style="color: var(--color-neutral-300);">اتصل بنا</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 style="color: white; margin-bottom: var(--spacing-md);">تواصل معنا</h4>
+                    <p style="color: var(--color-neutral-300); margin-bottom: var(--spacing-sm);">
+                        <i class="fas fa-phone" style="margin-left: var(--spacing-sm);"></i>
+                        0913279355
+                    </p>
+                    <p style="color: var(--color-neutral-300); margin-bottom: var(--spacing-sm);">
+                        <i class="fas fa-phone" style="margin-left: var(--spacing-sm);"></i>
+                        0915747007
+                    </p>
+                    <p style="color: var(--color-neutral-300); margin-bottom: var(--spacing-sm);">
+                        <i class="fas fa-phone" style="margin-left: var(--spacing-sm);"></i>
+                        0925168682
+                    </p>
+                </div>
+            </div>
+
+            <div
+                style="border-top: 1px solid var(--color-neutral-700); padding-top: var(--spacing-lg); text-align: center;">
+                <p style="color: var(--color-neutral-300);">
+                    &copy; 2024 شركة الرافد للخدمات النفطية. جميع الحقوق محفوظة.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
